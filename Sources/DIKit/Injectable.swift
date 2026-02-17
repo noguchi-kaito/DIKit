@@ -6,7 +6,7 @@
 //
 
 public protocol Injectable {
-    associatedtype Dependency
+    associatedtype Dependency: Sendable
     init(dependency: Dependency)
 }
 
